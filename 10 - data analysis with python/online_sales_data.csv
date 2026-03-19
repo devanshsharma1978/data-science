@@ -1,0 +1,101 @@
+id,first_name,last_name,age,city
+1,Aiden,Smith,15,New York
+2,Olivia,Johnson,,Los Angeles
+3,Noah,Williams,14,Chicago
+4,Emma,Brown,17,Houston
+5,Liam,Jones,15,Phoenix
+6,Ava,Garcia,16,Philadelphia
+7,Elijah,Miller,14,San Antonio
+8,Sophia,Davis,17,San Diego
+9,Lucas,Rodriguez,15,Dallas
+10,Isabella,Martinez,16,San Jose
+11,Mason,Hernandez,14,Austin
+12,Mia,Lopez,,Seattle
+13,Ethan,Gonzalez,15,Denver
+14,Amelia,Wilson,16,Boston
+15,Logan,Anderson,14,Detroit
+16,Harper,Thomas,17,Atlanta
+17,Jacob,Taylor,15,Miami
+18,Evelyn,Moore,16,Orlando
+19,Michael,Jackson,14,Tampa
+20,Abigail,Martin,17,Portland
+21,Benjamin,Lee,15,San Francisco
+22,Emily,Perez,16,Oakland
+23,Daniel,Thompson,14,Fresno
+24,Charlotte,White,17,Sacramento
+25,Henry,Harris,,San Mateo
+26,Scarlett,Sanchez,16,Redwood City
+27,Alexander,Clark,14,Palo Alto
+28,Grace,Ramirez,17,Mountain View
+29,James,Lewis,,Sunnyvale
+30,Chloe,Robinson,16,Santa Clara
+31,William,Walker,14,Cupertino
+32,Victoria,Young,17,Milpitas
+33,Joseph,Allen,15,Fremont
+34,Penelope,King,16,Union City
+35,Samuel,Wright,14,Hayward
+36,Riley,Scott,17,San Leandro
+37,David,Torres,15,Berkeley
+38,Lily,Nguyen,16,Albany
+39,Andrew,Hill,14,Richmond
+40,Zoey,Green,17,El Cerrito
+41,Joshua,Adams,15,Antioch
+42,Nora,Baker,16,Concord
+43,Christopher,Nelson,14,Walnut Creek
+44,Hannah,Carter,17,Pleasant Hill
+45,Anthony,Mitchell,15,Dublin
+46,Aria,Roberts,16,San Ramon
+47,Matthew,Turner,14,Danville
+48,Eleanor,Phillips,17,Livermore
+49,Isaac,Campbell,15,Pleasanton
+50,Stella,Parker,16,Alameda
+51,Caleb,Evans,14,San Bruno
+52,Lucy,Edwards,17,Burlingame
+53,Jayden,Collins,15,Millbrae
+54,Aurora,Stewart,16,San Carlos
+55,Owen,Morris,14,Belmont
+56,Violet,Rogers,17,San Mateo
+57,Jack,Reed,15,Half Moon Bay
+58,Ellie,Cook,16,Pacifica
+59,Luke,Morgan,14,Daly City
+60,Layla,Bell,17,South San Francisco
+61,Wyatt,Murphy,15,Brisbane
+62,Addison,Bailey,16,Novato
+63,Grayson,Rivera,14,San Rafael
+64,Lillian,Cooper,17,Petaluma
+65,Julian,Richardson,15,Rohnert Park
+66,Hazel,Cox,16,Santa Rosa
+67,Levi,Howard,14,Healdsburg
+68,Naomi,Ward,17,Windsor
+69,Isaiah,Brooks,15,Sebastopol
+70,Audrey,Diaz,16,Cotati
+71,Lincoln,Gray,14,Sonoma
+72,Claire,James,17,Napa
+73,Thomas,Watson,15,Yountville
+74,Skylar,Wood,16,Calistoga
+75,Hudson,Bennett,14,Vallejo
+76,Anna,Barnes,17,American Canyon
+77,Connor,Ross,15,Benicia
+78,Leah,Henderson,16,Fairfield
+79,Aaron,Coleman,14,Vacaville
+80,Sarah,Jenkins,17,Davis
+81,Nathan,Perry,15,Woodland
+82,Brooklyn,Powell,16,Winters
+83,Christian,Long,14,West Sacramento
+84,Paisley,Patterson,17,Sacramento
+85,Evan,Hughes,15,Elk Grove
+86,Madelyn,Price,16,Roseville
+87,Jonathan,Foster,14,Folsom
+88,Savannah,Sanders,17,Rancho Cordova
+89,Isaiah,Kelly,15,Citrus Heights
+90,Aaliyah,Butler,16,Carmichael
+91,Robert,Gray,14,Fair Oaks
+92,Autumn,Kim,17,Orangevale
+93,Kevin,Tran,15,Loomis
+94,Piper,Ng,16,Rocklin
+95,Brandon,Pham,14,Lincoln
+96,Julia,Chung,17,Auburn
+97,Jason,Park,15,Grass Valley
+98,Maya,Shah,16,Nevada City
+99,Tyler,Patel,14,Truckee
+100,Kayla,Mehta,17,Tahoe City

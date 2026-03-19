@@ -1,0 +1,8 @@
+2026-03-13 15:33:39-ArithmethicApp-DEBUG-adding 10 + 15 = 25
+2026-03-13 15:33:39-ArithmethicApp-DEBUG-subtract15 - 10 = 5
+2026-03-13 15:33:39-ArithmethicApp-DEBUG-multiply 10 * 10 = 100
+2026-03-13 15:33:39-ArithmethicApp-DEBUG-divide 20 / 10 = 2.0
+2026-03-13 15:38:02-ArithmethicApp-DEBUG-adding 10 + 15 = 25
+2026-03-13 15:38:02-ArithmethicApp-DEBUG-subtract15 - 10 = 5
+2026-03-13 15:38:02-ArithmethicApp-DEBUG-multiply 10 * 10 = 100
+2026-03-13 15:38:02-ArithmethicApp-ERROR-divide by zero error
